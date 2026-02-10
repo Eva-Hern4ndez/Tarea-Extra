@@ -1,0 +1,37 @@
+Unidad 2
+
+En general vimos Conceptos Básicos para iniciar a Programar
+
+Variables: Son datos que se almacenan en memoria y pueden cambiar de valor durante la ejecución del programa, según el stándar del lenguaje de programación, en general las variables no pueden ser de una sola letra porque posiblemente no
+pueden identificar el valor que se guarda en ellas, tampoco tan largas, el primer caracter será una letra, nunca un número y menos utilizar signos de puntuación, no se permiten espacios, por lo que si la variable consta de varias palabras
+se usa un guión bajo para separar las palabras o tambien sin espacios pero cada palabra puede iniciar en mayúscula para diferenciarlas. Esto con el fin de que el código sea entendible. Siempre hay que declarar las variables, antes del
+nombre que se le dara a la variable se escribe "var", esta es la palabra reservada en el caso del lenguaje de JavaScript.
+
+Datos: Son los valores que se le asignarán a las variables, existen de varios tipos, están los numéricos, es decir, números; en algunos lenguajes de programazión se separan los números enteros de los números decimales, sin embargo en
+JavaScript no, se pueden usar el máximo de números negativos y el máximo de números positivos, también en sus diferentes formas, decimales, con exponentes, de igual forma, negativo y positivo. Por otro lado están los datos lógicos, a los
+que también se les conocen como booleanos, que representan 2 valores, verdadero o falso, para estos se usan la palabras reservadas "true" y "false". Generalmente los valores booleanos son resultado de las operaciones comparativas y cuando
+un valor es Undefined también se considera falso. Por otro lado están los datos de caracter, que se utilizan para representar un símbolo de un código predeterminado, tomamos de base la recopilación de caracteres del código ASCII, siendo
+estos 128 caracteres. Siguiendo con los caracteres, tenemos las cadenas de caracteres, llamado String, es decir una secuencia ordenada de caracteres; en algunos lenguajes es diferente la declaración de un caracter a la de una cadena de
+caracteres, en JavaScript cuando se declara la cadena va a estar entre comillas dobles ("") o comillas simples ('').
+
+Operaciones de Datos: Ya con los datos realizamos distintas operaciones de acuerdo a lo que se quiere hacer o evaluar. Las operaciones numéricas, se refieren a las típicas operaciones aritméticas, siendo estas, suma, resta, multiplicación,
+división y porcentaje; ahora dependiendo del lenguaje es posible usar otras; éstas operaciones se realizan solamente con datos numéricos. También están las operaciones comparativas, en ellas se utilizan operadores en su mayoría binarios,
+para comparar datos, devolviendo falso o verdadero; tenemos la Igualdad (==) realizada con un doble igual, No Igualdad (!=) con un signo final de admiración con un igual, Mayor que (>) o Menor que (<) con el símbolo del mismo nombre, Mayor
+o igual que (>=) y también Menor o igual que (<=) realizado con su símbolo respectivo y un igual. Las comparaciones también se pueden hacer con variables que almacenen caracteres. Por otro lada, están las operaciones Lógicas, que son
+usadas con los operadores comparativos para cumplir condiciones; usando And, or y not, funcionando de la misma manera que la conjunción, la disyunción y la negación lógica, sus símbolos respectivos don &&, || y !.
+
+Estructura de Control de condiciones: Son utilizadas para la toma de decisiones, para ello se usa instrucciones condicionales con palabras reservadas.
+      IF, es una instrucción para ejecutar una porción de código si y sólo si la condición que se especificó es verdadera, es decir se cumplió.
+      IF... ELSE, instrucción para ejecutar una porción de código si la condición especificada se cumple y con su complemento ELSE, que nos da la alternativa a realizar si la condición de IF no se cumple.
+      IF...ELSE IF...ELSE, esta instrucción es similar a la anterior, pero a ELSE se le agrega un IF porque se va a evaluar otra condición y de igual forma si no se cumple tenemos la alternativa a realizar con ELSE.
+      SWITCH CASE, instrucción que se usa cuando se tienen varios bloques de código y se quieren escoger entre una opción de varias dependiendo del valor que tenga la variable en específico. Dentro de esta instrucción se agrega un "break"
+                    para detener la acción de evaluación ya que sólo nos interesaba una, también cuenta con una alternativa a realizar en caso ninguno de los datos coincidiera, este lo escontramos con un "default".
+
+Estructura de Control de Bucles: Estas permiten la repetir un bloque de código cierta cantidad de veces.
+    FOR, tiene una condición donde se especifica la cantidad de veces que se va a repetir, a la variable se le agrega dos mas, ++ para indicar que irá aumentando hasta llegar al límite establecido
+    WHILE, esta sin en cambio se repite mientras la condicion no se cumpla, se puede repetir incluso infinitamente.
+
+Palabras reservadas:
+    prompt, con este solicitamos el ingreso de algun dato y este se le asigna a la variable
+    const, es un espacio de memoria donde se guarda un valor que no va a cambiar, denominada constante
+    alert, con esta mostramos un mensaje al usuario
