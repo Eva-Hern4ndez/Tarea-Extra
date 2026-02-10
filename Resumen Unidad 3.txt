@@ -1,0 +1,35 @@
+#Unidad 3
+
+**Controladores de Versiones** son programas que llevan el control de los cambios realizados en los archivos, manteniendo un archivo original y generando copias con dichos cambios para una futura comparación o unificación de los datos. Funciona en forma
+de historial detallando cambios y si se trabaja con varias personas, quién ha hecho dicho cambio.
+
+GITHUB: Una de las herramientas para guardar archivos. Acá se crea una cuenta, la cual se va a estar sincronizando con el controlador de versiones, en este caso con GIT, y a la vez con los archivos y carpetas que enviemos a través de la línea de comandos.
+Para cargar archivos, primero en la página principal, ya dentro de nuestra cuenta de GITHUB, buscamos en el menú "Repositories" y damos click en "New Repositorie" donde habrá que darle un nombre, una descripción de lo que contendrá y opciones como si será
+público o privado, luego se creará el llamado Repositorio, en donde irán nuestros archivos. Después nos generará una serie de instrucciones de como agregar archivos en el repositorio y un enlace para comunicarnos de manera remota con GIT. Al realizar
+algun cambio en algun archivo GITHUB nos muestra ambas versiones, la que se subió originalmente y en paralelo una versión ya con los cambios, muestra resaltado en rojo la línea de código que sufrió cambios y con verde la parte nueva.
+
+GIT: Controlador de versiones que empezamos a conocer. Con este programa instalado en nuestro equipo podemos generar colecciones de archivos de nuestro equipo local en una base de datos remota, se controla a través de GIT BASH con líneas de códigos, pero
+se puede controlar también con la terminal que tenemos por default en nuestro sistema operativo. Se le da instrucciones al remoto, especificando que guarde, donde y como lo guarde, todo esto a través de comandos específicos para cada instrucción. Después
+de completar la instalación pedirá correr de una vez GIT BASH en donde se deberá configurar la cuenta con la que se va a trabajar. Cuando se menciona versiones, quiere decir que podemos ver los cambios que se han realizado en donde en algún momento
+queramos comparar o regresar a tal estado del archivo, se recopila la información y conforme se va ttrabajando pero en algún momento algo no funcionó podemos volver al momento en que el código estaba funcional y se podría intentar de otra manera. Los
+comandos siguientes son para configurar datos personales, sino lo hacemos va a estar pidiendo confirmación de datos solicitando usuario y contraseña en cada cambio, esto último se recomienda solo cuando el equipo lo usa más de una persona, ya que por
+seguridad no se puede dejar el acceso libre dado que pueden borrar datos por error, en el caso de que estemos seguros que solamente es de nuestro uso se aseguran de hacer una única verificación y pueden realizar cambios sin tanta confirmación.
+    git config --global user.name "nombre de usuario"         con este comando estamos identificando el usuario de la cuenta con la que se va a sincronizar datos.
+    git config --global user.email  "email@galileo.edu"       con este comando especificamos el correo con el que está creada la cuenta a utilizar.
+
+Ahora Para agregar archivos al Repositorio necesitamos primero la carpeta con la que enlazaremos los datos, nos ubicaremos dentro de la misma, configuramos que se vean las carpetas ocultas, ya que al iniciar la sincronización aparece una carpeta llamada
+.git, al verla confirmamos que ya estamos trabajando sobre el repositorio. Dentro de la carpeta de archivos damos click derecho y abrimos la terminal o GIT BASH, se abrirá la línea de comandos en donde ingresaremos:
+                                                          git init         comando para inicializar el repositorio, después de ejecutar aparecerá la carpeta oculta .git en la carpeta donde estemos trabajando
+git remote add origin <https:github.com/User/Name Repositorie.git>         acá al ejecutar se describre el enlace del repositorio al cual se va a vincular el controlador, este se hace una sola vez para sincronizar
+                                             git add "archivo.txt"         así agregamos un archivo por su nombre y extensión
+                                                        git add .          si agregamos en lugar del nombre un punto, estamos dando la instrucción de agregar todos los archivos nuevos
+                                      git commit -m "first commit"         con este comando especificamos el cambio que se realizó, para dar una idea de lo que se hizo o en este caso el primer cambio
+                                            git push origin master         con este comando confirmamos y guardamos cambios, en la página se actualizará y se verá todo lo que cambió
+                                            git checkout -b "rama"         con este se esta creando una rama aparte de la principal donde se podrá trabajar en paralelo del principar sin afectarlo y de igual forma nos ubica en la rama para trabajarla
+                                              git push origin rama         de igual forma confirma cambios, solamente que en este caso lleva el nombre de la rama en donde se hicieron estos cambios
+                                                            clear          este comando sirve para limpiar la pantalla de nuestra línea de comandos y no tener tanto código a la vista
+                                                        git status         este comando nos mostrará el estado de los archivos, si hiciera falta confirmar o subir un cambio
+                                                           git log         este nos dará un historial de los cambios que se han realizado
+                                                        .gitignore         al ejecutarse con un nombre de un archivo se le manda a hacer una lista de archivos, los cuales debe de ignorar
+            git clone <https:github.com/User/Name Repositorie.git>         comando seguido del URL del repositorio para clonar dicho repositorio
+                                    fatal: Not a git repository...         Si llegara a salir una línea similar es porque no se le dió una instrucción correcta
